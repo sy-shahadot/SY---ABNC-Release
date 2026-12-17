@@ -2,7 +2,7 @@
 
 Keeps your phone's own auto brightness, but never lets it go below a minimum you set.
 
-**Latest version:** v1.1.2 · **Android:** 12 or newer · No ads, no tracking, no internet permission.
+**Latest version:** v1.1.6 · **Android:** 12 or newer · No ads, no tracking, internet only for in-app updates.
 
 Works without any special permission. Shizuku is an optional extra.
 
